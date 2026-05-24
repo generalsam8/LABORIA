@@ -3,7 +3,7 @@ import doctor2 from '../assets/images/doctor2.jpg'
 import doctor3 from '../assets/images/doctor3.jpg'
 import doctor4 from '../assets/images/doctor4.jpg'
 import doctor5 from '../assets/images/doctor5.jpg'
-import doctor6 from '../assets/images/doctor6.jpg'
+//import doctor6 from '../assets/images/doctor6.jpg'
 
 function Doctors() {
   const doctors = [
@@ -32,11 +32,11 @@ function Doctors() {
       role: 'Orthopedic Surgeon',
       image: doctor5
     },
-    {
-      name: 'Dr. General Lucky',
-      role: 'Dermatologist',
-      image: doctor6
-    }
+    // {
+    //   name: 'Dr. General Lucky',
+    //   role: 'Dermatologist',
+    //   image: doctor6
+    // }
   ]
 
   return (
